@@ -409,3 +409,7 @@ details.reveal-box.output > summary { color: var(--ai); }
     .stage-arrow { transform: rotate(90deg); justify-self: center; }
     .output-doc { padding: 1.1rem; overflow-x: auto; }
 }
+
+/* What Drives My Work */
+.drives-intro { color: var(--text-secondary); max-width: 700px; margin: -0.5rem 0 2rem; }
+.drives-section .impact-card .read-more { display: inline-block; margin-top: 0.9rem; }
