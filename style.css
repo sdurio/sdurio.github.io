@@ -76,6 +76,19 @@ p a:hover, li a:hover { color: var(--accent-hover); }
 .nav-links { display: flex; list-style: none; gap: 1.6rem; }
 .nav-links a { font-size: 0.9rem; font-weight: 700; color: var(--text-secondary); }
 .nav-links a:hover { color: var(--accent); }
+.nav-links { align-items: center; }
+.nav-links a[aria-current="page"] { color: var(--text-primary); }
+.nav-links a.nav-cta {
+    background: var(--accent);
+    color: #062418;
+    padding: 0.45rem 1.1rem;
+    border-radius: 999px;
+    font-family: var(--font-heading);
+    font-weight: 800;
+}
+.nav-links a.nav-cta:hover { background: var(--accent-hover); color: #062418; }
+.text-link { color: var(--accent); font-weight: 700; white-space: nowrap; }
+.text-link:hover { color: var(--accent-hover); }
 
 /* ---------- Buttons ---------- */
 .btn {
@@ -343,11 +356,10 @@ p a:hover, li a:hover { color: var(--accent-hover); }
 @media (max-width: 860px) {
     .nav-container { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
     .nav-links {
-        gap: 1.1rem;
-        overflow-x: auto;
+        gap: 0.6rem 1rem;
+        flex-wrap: wrap;
         max-width: 100%;
         padding-bottom: 0.25rem;
-        scrollbar-width: none;
     }
     .nav-links::-webkit-scrollbar { display: none; }
     .nav-links a { white-space: nowrap; font-size: 0.85rem; }
