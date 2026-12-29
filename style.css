@@ -425,3 +425,173 @@ details.reveal-box.output > summary { color: var(--ai); }
 /* What Drives My Work */
 .drives-intro { color: var(--text-secondary); max-width: 700px; margin: -0.5rem 0 2rem; }
 .drives-section .impact-card .read-more { display: inline-block; margin-top: 0.9rem; }
+
+
+/* =========================================================
+   Multi-page layout (Dec 2026)
+   ========================================================= */
+.nav-links a[aria-current="page"]:not(.nav-cta) { color: var(--accent); border-bottom: 2px solid var(--accent); padding-bottom: 0.2rem; }
+.nav-links a.nav-cta[aria-current="page"] { color: #062418; box-shadow: 0 0 0 3px var(--accent-soft); }
+
+/* Keeps wide tables inside the phone screen */
+.container, .calc, .capabilities-grid > *, .verdict > *, .record { min-width: 0; max-width: 100%; }
+.container { max-width: 1120px; }
+.hero-name { overflow-wrap: break-word; }
+
+/* Key message and button stay above the fold */
+.hero.home-hero { padding: 7.5rem 0 3rem; }
+.hero.home-hero .hero-eyebrow { margin-bottom: 1rem; }
+.hero.home-hero .hero-title { margin-bottom: 1rem; }
+.hero.home-hero .hero-tagline { margin-bottom: 1.75rem; }
+.hero.home-hero .hero-tagline strong { color: var(--text-primary); }
+.hero.home-hero .hero-stats { margin: 2.25rem auto 0; }
+.hero.home-hero .stat-card { padding: 1.1rem 1rem; }
+.hero.page-hero { padding: 7.5rem 0 3.25rem; }
+.hero.page-hero .hero-name { font-size: clamp(2.1rem, 5vw, 3.1rem); max-width: 860px; margin-left: auto; margin-right: auto; }
+.hero.page-hero .hero-tagline { margin-bottom: 1.75rem; }
+.section { padding: 4.5rem 0; }
+.section-header { margin-bottom: 2rem; }
+.big-email { color: var(--accent); font-family: var(--font-heading); font-weight: 800; font-size: 1.35rem; }
+
+/* Even boxes on case study pages */
+.page-hero .hero-stats { display: flex; flex-wrap: wrap; justify-content: center; max-width: 760px !important; }
+.page-hero .stat-card { flex: 1 1 180px; max-width: 240px; padding: 1.2rem 1rem; }
+.project-card > .result-tag { align-self: flex-start; margin-top: auto; }
+
+/* One icon style everywhere */
+.card-icon, .impact-card > i { width: 2.75rem; height: 2.75rem; border-radius: 10px; background: var(--accent-soft); color: var(--accent); font-size: 1.15rem !important; display: inline-grid !important; place-items: center; }
+.card-top { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 1rem; }
+.sample-label { font-size: 0.78rem; color: var(--text-secondary); border: 1px solid var(--border-strong); border-radius: 999px; padding: 0.15rem 0.65rem; }
+.impact-card .read-more { display: inline-block; margin-top: 0.9rem; }
+
+.projects-grid.three { grid-template-columns: repeat(3, 1fr); }
+.more-link { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.9rem; }
+.path-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.path-card { display: block; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; }
+.path-card:hover { border-color: var(--accent); transform: translateY(-3px); }
+.path-card h3 { margin: 0.9rem 0 0.25rem; font-size: 1.15rem; }
+.path-card p { color: var(--text-secondary); }
+.video-frame { max-width: 820px; }
+.footer-links { margin-bottom: 0.75rem; }
+.footer-links a:hover { color: var(--accent); }
+.more-link a.btn-secondary { color: var(--text-primary); }
+.more-link a.btn-secondary:hover { color: var(--accent); }
+
+@media (max-width: 960px) { .projects-grid.three { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 860px) {
+    .navbar .nav-container { gap: 0.4rem; }
+    .hero.home-hero, .hero.page-hero { padding-top: 8rem; }
+}
+@media (max-width: 640px) {
+    .projects-grid.three, .path-grid { grid-template-columns: 1fr; }
+    .section { padding: 3.25rem 0; }
+    .nav-links { gap: 0.4rem 0.8rem; }
+    .nav-links a { font-size: 0.8rem; }
+    .nav-links a.nav-cta { padding: 0.35rem 0.8rem; }
+    .page-hero .stat-card { flex: 1 1 90px; padding: 0.8rem 0.4rem; }
+    .page-hero .stat-number { font-size: 1.35rem; }
+    .page-hero .stat-label { font-size: 0.68rem; letter-spacing: 0; text-transform: none; display: block; }
+    .page-hero .hero-stats { gap: 0.5rem; }
+    .output-doc table { font-size: 0.78rem; }
+    .output-doc th, .output-doc td { padding: 0.35rem; }
+    .hero.home-hero .hero-stats { grid-template-columns: repeat(3, 1fr); gap: 0.5rem; }
+    .hero.home-hero .stat-card { padding: 0.8rem 0.4rem; }
+    .hero.home-hero .stat-number { font-size: 1.25rem; }
+    .hero.home-hero .stat-label { font-size: 0.68rem; letter-spacing: 0; text-transform: none; display: block; }
+}
+
+/* =========================================================
+   Type scale and spacing
+   Page title 36-42 | Section 25 | Card 17 | Body 16 | Small 14
+   ========================================================= */
+:root { --font-heading: 'Source Serif 4', system-ui, sans-serif; --font-main: 'Source Sans 3', system-ui, sans-serif; }
+body { font-size: 1rem; line-height: 1.55; }
+p, li { text-wrap: pretty; }
+h1, h2, h3, h4 { text-wrap: balance; font-weight: 600; letter-spacing: -0.01em; }
+.container { max-width: 1040px; }
+
+.navbar { padding: 0.6rem 0; }
+.logo { display: inline-flex; align-items: center; gap: 0.6rem; letter-spacing: 0; font-size: 1.15rem; font-weight: 600; }
+.nav-links a { font-size: 0.92rem; font-weight: 600; }
+.nav-links a.nav-cta, .btn, .read-more, .flow-step .num, .big-email { font-family: var(--font-main); font-weight: 600; }
+.nav-links a.nav-cta { padding: 0.35rem 1rem; }
+.btn { padding: 0.6rem 1.2rem; font-size: 0.95rem; }
+
+/* Tops of pages: left-aligned, so the eye starts and stays on one edge */
+.hero { text-align: left; }
+.hero-ctas, .page-hero .hero-stats { justify-content: flex-start; }
+.hero.page-hero { padding: 5.5rem 0 2rem; }
+.hero.page-hero .hero-name { font-size: clamp(1.85rem, 4vw, 2.25rem); font-weight: 600; margin: 0 0 0.4rem; max-width: none; }
+.hero .hero-tagline, .hero.page-hero .hero-tagline { font-size: 1.08rem; margin: 0 0 1.1rem; max-width: 640px; }
+.page-hero .hero-stats { margin: 0 !important; gap: 0.75rem; }
+.page-hero .stat-card { flex: 0 1 200px; padding: 0.8rem 1rem; }
+
+.hero.home-hero { padding: 6rem 0 2.5rem; }
+.home-hero .container { display: grid; grid-template-columns: 1.7fr 1fr; gap: 3rem; align-items: center; }
+.hero.home-hero .hero-eyebrow { margin-bottom: 0.9rem; font-size: 0.875rem; }
+.hero.home-hero .hero-name { font-size: clamp(2.1rem, 5vw, 2.65rem); font-weight: 600; margin-bottom: 0.2rem; }
+.hero.home-hero .hero-title { font-size: 1.15rem; font-family: var(--font-main); font-weight: 600; margin-bottom: 0.9rem; }
+.hero.home-hero .hero-stats { margin: 0; grid-template-columns: 1fr; gap: 0.6rem; }
+.hero.home-hero .stat-card { padding: 0.75rem 1.1rem; display: grid; grid-template-columns: 6rem 1fr; align-items: center; gap: 0.75rem; }
+.stat-number, .hero.home-hero .stat-number { font-size: 1.5rem; font-weight: 600; margin: 0; line-height: 1.2; }
+.stat-label { font-size: 0.875rem; text-transform: none; letter-spacing: 0; line-height: 1.35; display: block; }
+
+.section { padding: 2.75rem 0; }
+.section-header { margin-bottom: 1.25rem; }
+.section-title { font-size: 1.55rem; }
+.section-intro { margin-top: 0.3rem; }
+.lead-text { font-size: 1.2rem; margin-bottom: 0.6rem; font-weight: 600; }
+.about-content p + p { margin-top: 0.6rem !important; }
+
+.card-icon, .impact-card > i { width: 2.1rem; height: 2.1rem; border-radius: 8px; font-size: 0.95rem !important; }
+.card-top { margin-bottom: 0.7rem; }
+.impact-card, .project-card, .path-card, .stage { padding: 1.15rem 1.25rem; }
+.impact-card i { margin-bottom: 0.7rem; }
+.impact-card h3, .project-card h3, .path-card h3, .job-title-box h3, .cap-group h3 { font-size: 1.08rem; margin-bottom: 0.3rem; }
+.path-card h3 { margin-top: 0.7rem; }
+.impact-card p, .path-card p, .project-card p, .flow-step p { font-size: 0.95rem; line-height: 1.5; }
+.project-card p { margin-bottom: 0.9rem; }
+.impact-card .read-more { margin-top: 0.5rem; }
+.impact-grid, .projects-grid, .path-grid { gap: 0.9rem; }
+.flow-step { padding: 1rem 1.1rem; }
+.flow-step .num { text-transform: none; letter-spacing: 0; font-size: 0.875rem; }
+.flow-step h4 { font-size: 1.02rem; margin: 0.1rem 0; }
+.more-link { margin-top: 1.25rem; }
+.sample-label { font-size: 0.8rem; }
+.result-tag { font-size: 0.84rem; padding: 0.2rem 0.65rem; }
+
+.capabilities-grid { gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.projects-grid:not(.three) { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.cap-group h3 { padding-bottom: 0.35rem; margin-bottom: 0.6rem; }
+.cap-group li { margin-bottom: 0.35rem; }
+.tool-tags { gap: 0.35rem; }
+.tool-tags span { padding: 0.15rem 0.65rem; font-size: 0.84rem; }
+
+.timeline { gap: 1.5rem; }
+.job-entry { padding-left: 1.4rem; }
+.job-header { margin-bottom: 0.3rem; }
+.job-title-box h3 { margin-bottom: 0; }
+.company { font-weight: 600; font-size: 0.95rem; }
+.job-summary { margin-bottom: 0.4rem; }
+.job-bullets li { margin-bottom: 0.25rem; }
+
+.contact-box { max-width: none; text-align: left; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem 2rem; }
+.contact-box > p { margin: 0 !important; flex: 1 1 320px; }
+.contact-box .section-title { margin: 0 !important; }
+.contact-box .contact-actions { margin: 0 !important; justify-content: flex-start; }
+.footer { padding: 1.5rem 0; font-size: 0.875rem; }
+.footer-links { margin-bottom: 0.3rem; }
+
+@media (max-width: 860px) {
+    .hero.home-hero, .hero.page-hero { padding-top: 7rem; }
+    .home-hero .container { grid-template-columns: 1fr; gap: 1.5rem; }
+}
+@media (max-width: 640px) {
+    .section { padding: 2.25rem 0; }
+    .nav-links a { font-size: 0.84rem; }
+    .contact-actions, .hero-ctas { flex-direction: row; }
+    .hero.home-hero .stat-card { padding: 0.6rem 0.9rem; }
+    .hero.home-hero .stat-number { font-size: 1.35rem; }
+    .hero.home-hero .stat-label, .page-hero .stat-label { font-size: 0.84rem; }
+    .page-hero .stat-card { flex: 1 1 90px; padding: 0.6rem; }
+}

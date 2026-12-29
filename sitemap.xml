@@ -1,16 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sdurio.github.io/</loc></url>
+  <url><loc>https://sdurio.github.io/about.html</loc></url>
+  <url><loc>https://sdurio.github.io/experience.html</loc></url>
+  <url><loc>https://sdurio.github.io/portfolio.html</loc></url>
+  <url><loc>https://sdurio.github.io/contact.html</loc></url>
   <url><loc>https://sdurio.github.io/Sparkle_Durio_Resume.pdf</loc></url>
   <url><loc>https://sdurio.github.io/operating-cadence.html</loc></url>
   <url><loc>https://sdurio.github.io/support-and-documentation.html</loc></url>
-  <url><loc>https://sdurio.github.io/case-studies/workflow-automation-grant-compliance.html</loc></url>
+  <url><loc>https://sdurio.github.io/portfiles/Calendar_Access_SOP.pdf</loc></url>
+  <url><loc>https://sdurio.github.io/portfiles/CEO%20Travel%20Briefing.pdf</loc></url>
+  <url><loc>https://sdurio.github.io/case-studies/ai-ops-toolkit.html</loc></url>
+  <url><loc>https://sdurio.github.io/case-studies/audit-readiness-procurement-controls.html</loc></url>
+  <url><loc>https://sdurio.github.io/case-studies/ceo-command-center.html</loc></url>
   <url><loc>https://sdurio.github.io/case-studies/executive-briefing-system.html</loc></url>
   <url><loc>https://sdurio.github.io/case-studies/governance-board-operations.html</loc></url>
-  <url><loc>https://sdurio.github.io/case-studies/audit-readiness-procurement-controls.html</loc></url>
   <url><loc>https://sdurio.github.io/case-studies/meeting-prep-automation.html</loc></url>
-  <url><loc>https://sdurio.github.io/case-studies/ai-ops-toolkit.html</loc></url>
-  <url><loc>https://sdurio.github.io/case-studies/ceo-command-center.html</loc></url>
   <url><loc>https://sdurio.github.io/case-studies/procurement-preference-calculator.html</loc></url>
   <url><loc>https://sdurio.github.io/case-studies/remote-operating-rhythm.html</loc></url>
+  <url><loc>https://sdurio.github.io/case-studies/workflow-automation-grant-compliance.html</loc></url>
 </urlset>

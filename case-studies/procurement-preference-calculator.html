@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Procurement Preference Calculator | Sparkle Durio</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="alternate icon" href="../favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
   <meta name="description" content="Case study and live demo: a bid evaluation calculator that applies a 5% small business / DVBE preference, picks the winner, and produces an audit-ready award record." />
   <link rel="canonical" href="https://sdurio.github.io/case-studies/procurement-preference-calculator.html" />
   <meta name="robots" content="index,follow,max-image-preview:large" />
@@ -17,7 +20,7 @@
   <link rel="stylesheet" href="../style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
   <style>
     .calc { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: var(--radius); padding: 1.5rem; }
@@ -63,26 +66,26 @@
 <body>
 
   <nav class="navbar" aria-label="Main">
-      <div class="container nav-container">
-          <a href="../index.html" class="logo">S<span>.</span>D</a>
-          <ul class="nav-links">
-              <li><a href="../index.html#about">About</a></li>
-              <li><a href="../index.html#experience">Experience</a></li>
-              <li><a href="../index.html#projects" aria-current="page">Case Studies</a></li>
-              <li><a href="../operating-cadence.html">Operating Cadence</a></li>
-              <li><a href="../index.html#contact" class="nav-cta">Contact</a></li>
-          </ul>
-      </div>
-  </nav>
+        <div class="container nav-container">
+            <a href="../index.html" class="logo" aria-label="Sparkle Durio, home"><img src="../favicon.svg" alt="" width="30" height="30" />Sparkle Durio</a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../experience.html">Experience</a></li>
+                <li><a href="../portfolio.html" aria-current="page">Portfolio</a></li>
+                <li><a href="../contact.html" class="nav-cta">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
 
-  <section class="hero" style="padding-bottom: 3rem;">
+  <section class="hero page-hero">
     <div class="container">
       <p style="color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 1rem;">
         <a href="../index.html" style="color: var(--accent);">Home</a> &rarr;
-        <a href="../index.html#projects" style="color: var(--accent);">Case Studies</a> &rarr;
-        Procurement Preference Calculator
+        <a href="../portfolio.html" style="color: var(--accent);">Portfolio</a> &rarr;
+        Bid Calculator
       </p>
-      <h1 class="hero-name" style="font-size: clamp(2rem, 5vw, 2.8rem);">Procurement Preference Calculator<br/>Try the Bid Evaluation Yourself</h1>
+      <h1 class="hero-name">Bid Calculator</h1>
       <p class="hero-tagline">Three bids come in. One vendor qualifies for a 5% small business preference. The calculator applies it the same way every time, names the winner, and writes the record an auditor will ask for.</p>
       <div class="hero-stats" style="max-width: 640px;">
         <div class="stat-card"><span class="stat-number">1,300+</span><span class="stat-label">Awards a Year</span></div>
@@ -95,8 +98,7 @@
   <section class="section bg-alt">
     <div class="container">
       <div class="section-header">
-        <span class="section-subtitle">The Problem</span>
-        <h2 class="section-title">Challenge</h2>
+        <h2 class="section-title">The Problem</h2>
       </div>
       <div class="about-content">
         <p class="lead-text">The lowest bid doesn't always win. Getting that right by hand, 1,300 times a year, is where compliance quietly slips.</p>
@@ -112,7 +114,6 @@
   <section class="section">
     <div class="container">
       <div class="section-header">
-        <span class="section-subtitle">Live Demo &middot; Mock Data</span>
         <h2 class="section-title">Run an Evaluation</h2>
         <p class="section-intro">Change a vendor number or any unit price. The subtotals, preference, winner, and award record update instantly.</p>
       </div>
@@ -152,7 +153,6 @@
   <section class="section bg-alt">
     <div class="container">
       <div class="section-header">
-        <span class="section-subtitle">How It Works</span>
         <h2 class="section-title">From Bids to Award</h2>
       </div>
       <div class="flow">
@@ -183,8 +183,7 @@
   <section class="section">
     <div class="container">
       <div class="section-header">
-        <span class="section-subtitle">Results</span>
-        <h2 class="section-title">Impact</h2>
+        <h2 class="section-title">The Results</h2>
       </div>
       <div class="impact-grid">
         <div class="impact-card">
@@ -198,7 +197,7 @@
           <p>Across 1,300+ transactions a year, evaluation went from hand math to a fill-in-the-numbers step.</p>
         </div>
         <div class="impact-card">
-          <i class="fas fa-file-shield"></i>
+          <i class="fas fa-file-contract"></i>
           <h3>The Audit Record</h3>
           <p>The calculator output became the official record for how each award was structured.</p>
         </div>
@@ -209,8 +208,7 @@
   <section class="section bg-alt">
     <div class="container">
       <div class="section-header">
-        <span class="section-subtitle">Enterprise Translation</span>
-        <h2 class="section-title">Why This Maps to Tech</h2>
+        <h2 class="section-title">What This Means for You</h2>
       </div>
       <div class="why-grid">
         <div class="why-card">
@@ -232,8 +230,7 @@
   <section class="section">
     <div class="container">
       <div class="section-header">
-        <span class="section-subtitle">More Case Studies</span>
-        <h2 class="section-title">Related Work</h2>
+        <h2 class="section-title">More of My Work</h2>
       </div>
       <div class="projects-grid">
         <div class="project-card">
@@ -242,12 +239,12 @@
           <a href="audit-readiness-procurement-controls.html" class="result-tag">$75K+ misallocations prevented &rarr;</a>
         </div>
         <div class="project-card">
-          <h3>AI Ops Toolkit</h3>
+          <h3>AI Writing Toolkit</h3>
           <p>Includes a Software and Vendor Request SOP with approval thresholds and an expedited path.</p>
           <a href="ai-ops-toolkit.html" class="result-tag ai">See the toolkit &rarr;</a>
         </div>
         <div class="project-card">
-          <h3>How I Work Remotely</h3>
+          <h3>Working From Anywhere</h3>
           <p>The operating habits behind delivering this kind of work without sharing a building.</p>
           <a href="remote-operating-rhythm.html" class="result-tag">See the rhythm &rarr;</a>
         </div>
@@ -256,10 +253,11 @@
   </section>
 
   <footer class="footer">
-    <div class="container">
-      <p>&copy; 2026 Sparkle Durio. <a href="../index.html" style="color: var(--accent);">Executive Operations &amp; Strategic Partnership.</a></p>
-    </div>
-  </footer>
+        <div class="container">
+            <p class="footer-links"><a href="../index.html">Home</a> &middot; <a href="../about.html">About</a> &middot; <a href="../experience.html">Experience</a> &middot; <a href="../portfolio.html">Portfolio</a> &middot; <a href="../contact.html">Contact</a></p>
+            <p>&copy; 2026 Sparkle Durio. Executive Assistant &amp; Executive Business Partner.</p>
+        </div>
+    </footer>
 
   <script>
   (function () {

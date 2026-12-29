@@ -3,24 +3,21 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
     <title>Sparkle Durio | Executive Assistant &amp; Executive Business Partner</title>
-    <meta name="description" content="Executive Assistant and Executive Business Partner supporting C-suite leaders and boards with calendar management, travel, expense reports, meeting follow-through, and the systems behind them. Remote (Sacramento, CA)." />
+    <meta name="description" content="Executive Assistant and Executive Business Partner in Sacramento, CA. I support executives and boards with calendars, travel, meetings and follow-through." />
     <link rel="canonical" href="https://sdurio.github.io/" />
-
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="alternate icon" href="favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <meta name="robots" content="index,follow,max-image-preview:large" />
     <meta name="theme-color" content="#0E1218" />
-
-    <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Sparkle Durio" />
     <meta property="og:title" content="Sparkle Durio | Executive Assistant &amp; Executive Business Partner" />
-    <meta property="og:description" content="Most executives don't need more help. They need fewer fires. I build the systems that put them out before they start." />
+    <meta property="og:description" content="Executive Assistant and Executive Business Partner in Sacramento, CA. I support executives and boards with calendars, travel, meetings and follow-through." />
     <meta property="og:url" content="https://sdurio.github.io/" />
-    <!-- TODO: Create a simple banner image and set the absolute URL below -->
     <meta property="og:image" content="https://sdurio.github.io/images/social-share-1200x630.png" />
     <meta property="og:image:alt" content="Sparkle Durio | Executive Assistant &amp; Executive Business Partner" />
-
     <!-- Structured Data: Person -->
     <script type="application/ld+json">
     {
@@ -38,521 +35,113 @@
         }
     }
     </script>
-
-  <link rel="stylesheet" href="style.css" />
-
-  <!-- Google Fonts: Nunito for headings, Lato for body -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet" />
-
-  <!-- Font Awesome for subtle icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <!-- Sends old shared links to the new pages -->
+    <script>
+        (function () {
+            var moved = { '#about': 'about.html', '#drives': 'about.html', '#capabilities': 'about.html#skills', '#impact': 'portfolio.html', '#experience': 'experience.html', '#projects': 'portfolio.html', '#walkthrough': 'case-studies/workflow-automation-grant-compliance.html#video', '#contact': 'contact.html' };
+            if (moved[location.hash]) { location.replace(moved[location.hash]); }
+        })();
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
 </head>
 <body>
 
-    <!-- Sticky Navigation -->
     <nav class="navbar" aria-label="Main">
         <div class="container nav-container">
-            <a href="index.html" class="logo">S<span>.</span>D</a>
+            <a href="index.html" class="logo" aria-label="Sparkle Durio, home"><img src="favicon.svg" alt="" width="30" height="30" />Sparkle Durio</a>
             <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Case Studies</a></li>
-                <li><a href="operating-cadence.html">Operating Cadence</a></li>
-                <li><a href="#contact" class="nav-cta">Contact</a></li>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html" class="nav-cta">Contact</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <header class="hero">
+    <header class="hero home-hero">
         <div class="container">
-            <div class="hero-content reveal">
-                <span class="hero-eyebrow"><span class="dot"></span> Open to remote Executive Assistant &amp; Executive Business Partner roles</span>
-                <h1 class="hero-name">Sparkle Durio</h1>
-                <h2 class="hero-title">Executive Assistant &amp; Executive Business Partner | C-Suite &amp; Board Support</h2>
-                <p class="hero-tagline">I support CEOs, COOs, and Boards with calendars, travel, meetings, and follow-through, and I build the systems that keep commitments moving so leaders never have to wonder whether something got handled.</p>
-
-                <div class="hero-stats">
-                    <div class="stat-card">
-                        <span class="stat-number">130+</span>
-                        <span class="stat-label">Executive Hours Saved Annually</span>
-                    </div>
-                    <div class="stat-card">
-                        <span class="stat-number">$75K+</span>
-                        <span class="stat-label">Annual Cost Misallocations Prevented</span>
-                    </div>
-                    <div class="stat-card">
-                        <span class="stat-number">95%+</span>
-                        <span class="stat-label">On-Time Meeting Execution</span>
-                    </div>
-                </div>
-
-                <div class="hero-ctas">
-                    <a href="#experience" class="btn btn-primary">View Experience</a>
-                    <a href="#projects" class="btn btn-secondary"><i class="fa-solid fa-layer-group"></i> See Case Studies</a>
-                    <a href="#walkthrough" class="btn btn-secondary"><i class="fa-solid fa-circle-play"></i> Watch 2-Min Walkthrough</a>
-                    <a href="https://linkedin.com/in/sparkledurio/" target="_blank" class="btn btn-secondary"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-                </div>
+            <div class="hero-words">
+            <span class="hero-eyebrow"><span class="dot"></span> Open to work: remote, or hybrid in Sacramento</span>
+            <h1 class="hero-name">Sparkle Durio</h1>
+            <p class="hero-title">Executive Assistant &amp; Executive Business Partner</p>
+            <p class="hero-tagline"><strong>Most executives don't need more help. They need fewer fires.</strong><br/>I handle the calendars, travel, meetings and follow-up, so nothing gets missed.</p>
+            <div class="hero-ctas">
+                <a href="contact.html" class="btn btn-primary">Contact me</a>
+                <a href="portfolio.html" class="btn btn-secondary">See my work</a>
+            </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-card"><span class="stat-number">130+</span><span class="stat-label">Executive hours saved a year</span></div>
+                <div class="stat-card"><span class="stat-number">30 to 5</span><span class="stat-label">Days to finish certificates</span></div>
+                <div class="stat-card"><span class="stat-number">100%</span><span class="stat-label">Board quorum, every quarter</span></div>
             </div>
         </div>
     </header>
 
-    <!-- About Section -->
-    <section id="about" class="section about-section">
+    <section class="section bg-alt">
         <div class="container">
-            <div class="section-header reveal">
-                <span class="section-subtitle">The Right Hand</span>
-                <h2 class="section-title">About Me</h2>
+            <div class="section-header">
+                <h2 class="section-title">Real Results</h2>
+                <p class="section-intro">Three examples from real jobs. Each one shows the problem, what I did and what changed.</p>
             </div>
-            <div class="about-content reveal">
-                <p class="lead-text">Executive Assistant and Executive Business Partner with 12+ years supporting CEOs, COOs, and Boards in high-accountability environments: state government, the courts, and mission-driven nonprofits.</p>
-                <p>My approach is built on the belief that executives don't run out of vision. They run out of time and clarity. I bridge that gap by building operating cadences: the rhythm of priorities, meetings, and follow-through that keeps an organization moving. Whether automating a $5M grant workflow or managing board governance, my goal is to ensure the right information reaches the right people at the right time. Day to day, that means owning calendars, travel, expense reports, meeting prep, and the follow-up that turns decisions into done. I think a step ahead, close the loop, and handle confidential matters with discretion.</p>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="card-top"><i class="card-icon fa-solid fa-clock" aria-hidden="true"></i></div>
+                    <h3>130+ Hours Back for Two Executives</h3>
+                    <p>A CEO and a COO had colliding calendars and scattered information. I gave them short briefs and a predictable week.</p>
+                    <div class="card-footer">
+                        <span class="result-tag">130+ hours a year</span>
+                        <a href="case-studies/executive-briefing-system.html" class="read-more">See how &rarr;</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-top"><i class="card-icon fa-solid fa-bolt" aria-hidden="true"></i></div>
+                    <h3>Certificates in 5 Days, Not 30</h3>
+                    <p>Course certificates were graded and emailed one by one. I built a tracker that scored everyone and sent them in one batch.</p>
+                    <div class="card-footer">
+                        <span class="result-tag">30 days to 5</span>
+                        <a href="case-studies/workflow-automation-grant-compliance.html" class="read-more">See how, with video &rarr;</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-top"><i class="card-icon fa-solid fa-users" aria-hidden="true"></i></div>
+                    <h3>A Full Board at Every Quarterly Meeting</h3>
+                    <p>Board papers came late and decisions slowed down. I sent materials a week early and tracked every decision.</p>
+                    <div class="card-footer">
+                        <span class="result-tag">100% quorum</span>
+                        <a href="case-studies/governance-board-operations.html" class="read-more">See how &rarr;</a>
+                    </div>
+                </div>
+            </div>
+            <p class="more-link"><a href="portfolio.html" class="btn btn-secondary">See my full portfolio</a></p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Are You Looking For?</h2>
+            </div>
+            <div class="path-grid">
+                <a href="about.html" class="path-card"><i class="card-icon fa-solid fa-user" aria-hidden="true"></i><h3>Who I am</h3><p>My story, my strengths and how I work</p></a>
+                <a href="experience.html" class="path-card"><i class="card-icon fa-solid fa-briefcase" aria-hidden="true"></i><h3>Where I've worked</h3><p>My job history and resume</p></a>
+                <a href="portfolio.html" class="path-card"><i class="card-icon fa-solid fa-folder-open" aria-hidden="true"></i><h3>What I can do</h3><p>Real results and work samples</p></a>
             </div>
         </div>
     </section>
 
-	<!-- What Drives My Work (strengths) -->
-    <section id="drives" class="section drives-section">
+    <section class="section bg-alt">
         <div class="container">
-            <div class="section-header reveal">
-                <span class="section-subtitle">My Strengths</span>
-                <h2 class="section-title">What Drives My Work</h2>
-            </div>
-            <p class="drives-intro reveal">Six strengths show up in everything I do. Here's what each one looks like on the job.</p>
-            <div class="impact-grid">
-                <div class="impact-card reveal">
-                    <i class="fa-solid fa-comments"></i>
-                    <h3>Communicator</h3>
-                    <p>I ask before I tell. Every new leader gets the same first question: what are the top three things you need from me?</p>
-                    <a href="case-studies/remote-operating-rhythm.html" class="read-more">How I work remotely &rarr;</a>
-                </div>
-                <div class="impact-card reveal">
-                    <i class="fa-solid fa-bullseye"></i>
-                    <h3>Focused</h3>
-                    <p>Give me a goal and I'll build the plan backward from the deadline, so nothing important shows up at the last minute.</p>
-                    <a href="operating-cadence.html" class="read-more">See my operating cadence &rarr;</a>
-                </div>
-                <div class="impact-card reveal">
-                    <i class="fa-solid fa-handshake"></i>
-                    <h3>Accommodator</h3>
-                    <p>Two executives, two styles, one calendar. I find the version of the plan that everyone can say yes to.</p>
-                    <a href="case-studies/governance-board-operations.html" class="read-more">Board operations &rarr;</a>
-                </div>
-                <div class="impact-card reveal">
-                    <i class="fa-solid fa-heart"></i>
-                    <h3>Purpose</h3>
-                    <p>I do my best work when I know who it helps. Education, the courts, public safety: my career has followed the mission.</p>
-                    <a href="case-studies/workflow-automation-grant-compliance.html" class="read-more">Grant program work &rarr;</a>
-                </div>
-                <div class="impact-card reveal">
-                    <i class="fa-solid fa-hand-holding-heart"></i>
-                    <h3>Service-Centric</h3>
-                    <p>Making a leader's day easier is the fun part. The best support is the kind nobody has to ask for.</p>
-                    <a href="case-studies/executive-briefing-system.html" class="read-more">Executive briefings &rarr;</a>
-                </div>
-                <div class="impact-card reveal">
-                    <i class="fa-solid fa-magnifying-glass-chart"></i>
-                    <h3>Analyst</h3>
-                    <p>I check the numbers twice, then once more. Clean records and clear logic make every decision easier.</p>
-                    <a href="case-studies/audit-readiness-procurement-controls.html" class="read-more">Audit readiness &rarr;</a>
-                </div>
-            </div>
-        </div>
-    </section>
-	
-    <!-- Selected Impact (Key Achievements) -->
-    <section id="impact" class="section impact-section bg-alt">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-subtitle">Proven Results</span>
-                <h2 class="section-title">Selected Impact</h2>
-            </div>
-            <div class="impact-grid">
-                <div class="impact-card reveal">
-                    <i class="fa-solid fa-clock-rotate-left"></i>
-                    <h3>130+ hours/year</h3>
-                    <p>Returned to executive capacity through proactive management.</p>
-                </div>
-                <div class="impact-card reveal">
-                    <i class="fa-solid fa-shield-check"></i>
-                    <h3>$75K+</h3>
-                    <p>In annual cost misallocations prevented via audit oversight.</p>
-                </div>
-                <div class="impact-card reveal">
-                    <i class="fa-solid fa-bolt"></i>
-                    <h3>83% Faster</h3>
-                    <p>Compliance cycle time reduced from 30 days to 5 days via workflow automation.</p>
-                </div>
-                <div class="impact-card reveal">
-                    <i class="fa-solid fa-chart-line"></i>
-                    <h3>35% Fewer</h3>
-                    <p>Operational delays through system improvements.</p>
-                </div>
-                <div class="impact-card reveal">
-                    <i class="fa-solid fa-users"></i>
-                    <h3>$5M+</h3>
-                    <p>Supported executive decision cadence and governance across portfolios with audit-ready controls.</p>
-                </div>
-                <div class="impact-card reveal">
-                    <i class="fa-solid fa-file-circle-check"></i>
-                    <h3>75% Reduction</h3>
-                    <p>In records misfiles through stronger internal controls.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Core Capabilities -->
-    <section id="capabilities" class="section capabilities-section">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-subtitle">Expertise</span>
-                <h2 class="section-title">Core Capabilities</h2>
-            </div>
-            <div class="capabilities-grid">
-            	<div class="cap-group reveal">
-                	<h3>Executive Support &amp; Partnership</h3>
-					<ul>
-						<li>Strategic business partnering</li>
-						<li>Executive decision support & briefing systems</li>
-						<li>Calendar management, travel &amp; expense reports</li>
-						<li>Meeting coordination &amp; follow-through</li>
-						<li>Confidentiality &amp; discretion</li>
-						<li>Calendar & operating cadence strategy</li>
-						<li>Executive communications</li>
-					</ul>
-				</div>
-				<div class="cap-group reveal">
-					<h3>Governance & Compliance</h3>
-					<ul>
-						<li>Board operations & communications</li>
-						<li>Regulatory compliance oversight</li>
-						<li>Audit readiness & documentation</li>
-						<li>MOU & contract governance</li>
-						<li>Information management</li>
-					</ul>
-				</div>
-				<div class="cap-group reveal">
-					<h3>Systems & Execution</h3>
-					<ul>
-						<li>Workflow automation (no-code)</li>
-						<li>Process mapping & SOP development</li>
-						<li>Project & program management</li>
-						<li>Vendor strategy & procurement</li>
-						<li>Cross-functional coordination</li>
-					</ul>
-				</div>
-                <div class="cap-group reveal">
-                    <h3>Tools & Platforms</h3>
-                    <div class="tool-tags">
-  						<span>Google Workspace</span>
-  						<span>Microsoft 365</span>
-  						<span>Asana</span>
-  						<span>Monday.com</span>
-  						<span>Airtable</span>
-  						<span>Notion</span>
-  						<span>Salesforce</span>
-  						<span>Power BI</span>
-  						<span>DocuSign</span>
-  						<span>Slack</span>
-  						<span>SharePoint</span>
-  						<span>Zoom</span>
-  						<span>Advanced Excel</span>
-  						<span>Zapier</span>
-  						<span class="ai">Claude</span>
-  						<span class="ai">ChatGPT</span>
-  						<span class="ai">Zapier Agents</span>
-					</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="section experience-section bg-alt">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-subtitle">Career Path</span>
-                <h2 class="section-title">Professional Experience</h2>
-            </div>
-
-            <div class="timeline">
-<!-- Job 0 -->
-<div class="job-entry reveal">
-    <div class="job-header">
-        <div class="job-title-box">
-            <h3>Administrative Assistant Coordinator</h3>
-            <span class="company">eRepublic</span>
-        </div>
-        <span class="date">Oct 2025 – Jan 2026</span>
-    </div>
-    <p class="job-summary">
-        Supported client delivery and internal operations by coordinating scheduling, managing project systems, and ensuring accuracy across vendor and procurement data workflows.
-    </p>
-    <ul class="job-bullets">
-  		<li>Coordinated scheduling across client engagements and internal workflows by managing shared calendars and arranging kickoff calls and status meetings while capturing insights and documenting action items in Salesforce.</li>
-  		<li>Facilitated seamless project execution by organizing timelines, maintaining documentation, and coordinating webinar logistics to maintain delivery cadence across multiple concurrent initiatives.</li>
-  		<li>Reviewed procurement databases and award communications to accurately update system records, recording vendor participation and publishing intent-to-award notices with high accuracy.</li>
-	</ul>
-</div>
-                
-<!-- Job 1 -->
-                <div class="job-entry reveal">
-                    <div class="job-header">
-                        <div class="job-title-box">
-                            <h3>Grant Program Administrative Coordinator</h3>
-                            <span class="company">Judicial Council of California</span>
-                        </div>
-                        <span class="date">Apr 2025 – Oct 2025</span>
-                    </div>
-                    <p class="job-summary">Supported statewide grant operations and stakeholder coordination by improving compliance workflows, modernizing documentation systems, and ensuring seamless delivery of high-visibility training and grantee events.</p>
-                    <ul class="job-bullets">
-  						<li>Digitized compliance workflows by designing automated spreadsheets and MailMerge systems that reduced processing time from 30 days to 5 days (83% improvement), enabling faster decision cycles.</li>
-  						<li>Coordinated a statewide $5M grant program spanning 13 counties, contributing to a 50% increase in compliance rates and 75% funding utilization through proactive stakeholder communication.</li>
-  						<li>Maintained governance accuracy for 15+ MOUs by tracking statutory language and regulatory citations, reducing error rates by 10% and strengthening audit outcomes.</li>
-  						<li>Developed standardized templates and audit-ready documentation that saved 80 labor hours annually, improving transparency and executive confidence in program operations.</li>
-					</ul>
-                </div>
-
-                <!-- Job 2 -->
-                <div class="job-entry reveal">
-                    <div class="job-header">
-                        <div class="job-title-box">
-                            <h3>Senior Executive Assistant to the CEO &amp; COO</h3>
-                            <span class="company">NAMI California</span>
-                        </div>
-                        <span class="date">Dec 2022 – Sep 2024</span>
-                    </div>
-                    <p class="job-summary">Provided strategic support to two senior executives by managing competing priorities, board coordination, travel, and communications to improve leadership focus and organizational efficiency.</p>
-                    <ul class="job-bullets">
-  						<li>Owned executive operations for CEO and COO, reclaiming 130+ executive hours annually through the implementation of automated briefings, decision memos, and productivity-aligned scheduling.</li>
-  						<li>Managed calendars, travel, and expense reports for the CEO and COO at the same time, keeping both leaders prepared for every commitment.</li>
-  						<li>Elevated board governance by managing agendas, decision trackers, and timed reminders, achieving 100% quorum and accelerating decision cycles that improved organizational responsiveness.</li>
-  						<li>Directed vendor strategy for executive retreats and conferences by negotiating contracts and optimizing logistics, generating $6K+ in annual savings.</li>
-  						<li>Strengthened executive follow-through by implementing structured decision-tracking systems, ensuring leadership had timely access to essential materials and stakeholder updates.</li>
-					</ul>
-                </div>
-
-                <!-- Job 3 -->
-                <div class="job-entry reveal">
-                    <div class="job-header">
-                        <div class="job-title-box">
-                            <h3>Executive &amp; Board Operations Associate</h3>
-                            <span class="company">Umoja Community Education Foundation</span>
-                        </div>
-                        <span class="date">Aug 2021 – Nov 2022</span>
-                    </div>
-                    <p class="job-summary">Enabled executive and board operations through stronger scheduling systems, improved collaboration tools, and reliable support for governance and grant reporting processes.</p>
-                    <ul class="job-bullets">
-  						<li>Partnered with executive leadership to prepare board-ready materials and maintain stakeholder alignment across high-visibility governance initiatives.</li>
-  						<li>Coordinated travel, visas, and expense reports for leadership, including a board and staff delegation to an education summit in Ghana.</li>
-  						<li>Implemented a cloud-based project management system that reduced cross-departmental delays by 35% and improved visibility into deliverables across five major global projects.</li>
- 						<li>Established a “one-week-early” preparation baseline, ensuring stakeholders received 100% of required materials ahead of deadlines to strengthen collaboration and execution.</li>
-  						<li>Enhanced operations by proactively managing schedules and implementing contingency plans, resulting in 95%+ on-time meeting starts across strategic discussions.</li>
-					</ul>
-                </div>
-
-                <!-- Job 4 -->
-                <div class="job-entry reveal">
-                    <div class="job-header">
-                        <div class="job-title-box">
-                            <h3>Program Operations Analyst</h3>
-                            <span class="company">California Department of Corrections & Rehabilitation</span>
-                        </div>
-                        <span class="date">Oct 2015 – Jan 2021</span>
-                    </div>
-                    <p class="job-summary">Improved procurement accuracy, strengthened audit oversight, and supported mission-critical purchasing operations in a highly regulated environment.</p>
-                    <ul class="job-bullets">
-  						<li>Managed 1.3K+ annual procurement transactions by developing a specialized procurement calculator that reduced processing time by 30% and saved 200 labor hours annually.</li>
-  						<li>Conducted 20–50 weekly audits of procurement records and invoices, improving audit accuracy rates by 25% through standardized processes and proactive issue identification.</li>
-  						<li>Digitized 3K+ physical records into a centralized system, improving retrieval efficiency by 40% and reducing misfile incidents by 75% for high-volume procurement environments.</li>
-					</ul>
-                </div>
-
-                <!-- Job 5 -->
-                <div class="job-entry reveal">
-                    <div class="job-header">
-                        <div class="job-title-box">
-                            <h3>Analyst, Procurement & Contracts</h3>
-                            <span class="company">California Department of Corrections & Rehabilitation</span>
-                        </div>
-                        <span class="date">Oct 2013 – Oct 2015</span>
-                    </div>
-                    <p class="job-summary">Supported procurement operations through accurate documentation, process improvement, and contract tracking in a complex state environment.</p>
-                    <ul class="job-bullets">
-  						<li>Served as a central liaison for institutional buyers, providing guidance on procurement decisions and maintaining transparent communication to support workflow continuity.</li>
-  						<li>Managed documentation and audit-ready logs for $5M+ in purchasing activity, reducing internal audit error rates by 65%.</li>
-  						<li>Processed 780+ annual requests while improving contract cycle efficiency by reducing processing timelines from five to four business days.</li>
-					</ul>
-                </div>
-
-                <!-- Earlier Experience -->
-                <div class="earlier-exp reveal">
-                    <h3>Early Career Experience | Operations, Events & Client Services</h3>
-                    <p>Various Organizations</p>
-					<ul class="job-bullets">
-  						<li>Developed early expertise in operations, logistics, and client-facing execution that now underpins my work in executive support.</li>
-  						<li>Built a foundation in operations, logistics, and client service across event, administrative, and consulting environments, supporting high-volume and fast-paced workflows.</li>
-  						<li>Coordinated event logistics, vendor communications, and on-site execution, developing early expertise in stakeholder management and real-time problem solving.</li>
-						<li>Delivered financial literacy workshops and led outreach initiatives, increasing community engagement and event participation by 15%.</li>
-  						<li>Conducted market research and data analysis to support real estate investment planning and long-term program strategy.</li>
-  						<li>Managed client-facing operations including scheduling, communications, and service delivery, strengthening retention and customer experience.</li>
-						<li>Led early digital record organization and documentation efforts, establishing systems that improved data accuracy, accessibility, and compliance.</li>
-  						<li>Navigated complex travel logistics and vendor coordination, consistently resolving disruptions and ensuring seamless execution under pressure.</li>
-					</ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Case Studies Section -->
-    <section id="projects" class="section projects-section">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-subtitle">Case Studies</span>
-                <h2 class="section-title">Projects &amp; Case Studies</h2>
-                <p class="section-intro">Two tracks: systems I built and measured on the job, and the tech operations toolkit I am building now with automation and AI.</p>
-                <p class="section-intro">Looking for documentation, support, and customer success work? <a href="support-and-documentation.html" class="text-link">See Support &amp; Docs&nbsp;&rarr;</a></p>
-            </div>
-
-            <!-- Track 1 -->
-            <div class="track">
-                <div class="track-header reveal">
-                    <h3><i class="fa-solid fa-trophy"></i> Proven Results</h3>
-                    <p>Measured outcomes from real roles</p>
-                </div>
-                <div class="projects-grid">
-                    <div class="project-card featured reveal" id="walkthrough">
-                        <div class="featured-text">
-                        <div class="card-tags"><span>Workflow Automation</span><span>Compliance</span></div>
-                        <h3>Workflow Automation &amp; 83% Cycle-Time Reduction</h3>
-                        <p><strong>Challenge:</strong> A manual, 13-county grant compliance process created a 30-day bottleneck for executive approvals.<br>
-                        <strong>Intervention:</strong> Built an automated tracking system (Excel + Mail Merge) and standardized statewide templates.<br>
-                        <strong>Impact:</strong> Reduced processing to 5 days (83% improvement) and strengthened audit readiness through standardized documentation.</p>
-                        <div class="card-footer">
-                            <span class="result-tag">30 &rarr; 5 days (83% faster)</span>
-                            <a href="case-studies/workflow-automation-grant-compliance.html" class="read-more">Read case study &rarr;</a>
-                        </div>
-                        </div>
-                        <div class="featured-media">
-                        <p class="video-label">Watch the 2-minute walkthrough</p>
-                        <div class="video-wrap">
-                            <iframe src="https://www.youtube.com/embed/iSI7_Q8qpm8"
-                                title="2-minute walkthrough: certification workflow from 30 days to 5"
-                                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-                        </div>
-                        </div>
-                    </div>
-                    <div class="project-card reveal">
-                        <div class="card-tags"><span>Executive Partnership</span></div>
-                        <h3>Executive Capacity &amp; Briefing Strategy</h3>
-                        <p>Decision memos, structured briefings, and a calendar redesign (internal meetings early in the week, external later, agendas sent ahead) for a CEO and COO.</p>
-                        <div class="card-footer">
-                            <span class="result-tag">130+ hours reclaimed / year</span>
-                            <a href="case-studies/executive-briefing-system.html" class="read-more">Read &rarr;</a>
-                        </div>
-                    </div>
-                    <div class="project-card reveal">
-                        <div class="card-tags"><span>Governance</span></div>
-                        <h3>Board Governance &amp; Quorum Optimization</h3>
-                        <p>Redesigned the board communication rhythm and set a one-week-early materials baseline for high-visibility meetings.</p>
-                        <div class="card-footer">
-                            <span class="result-tag">100% quorum achieved</span>
-                            <a href="case-studies/governance-board-operations.html" class="read-more">Read &rarr;</a>
-                        </div>
-                    </div>
-                    <div class="project-card reveal">
-                        <div class="card-tags"><span>Procurement</span><span>Controls</span></div>
-                        <h3>$5M Portfolio Audit-Readiness &amp; Cost Control</h3>
-                        <p>Built a custom procurement calculator and digitized 3,000+ records into a centralized system in a highly regulated environment.</p>
-                        <div class="card-footer">
-                            <span class="result-tag">$75K+ misallocations prevented</span>
-                            <a href="case-studies/audit-readiness-procurement-controls.html" class="read-more">Read &rarr;</a>
-                        </div>
-                    </div>
-                    <div class="project-card reveal">
-                        <div class="card-tags"><span>Procurement</span><span>Live Demo</span><span class="mock">Mock data</span></div>
-                        <h3>Procurement Preference Calculator</h3>
-                        <p>A working rebuild of my bid evaluation tool: enter three bids, apply the 5% small business / DVBE preference, see the winner and the audit record. Try it yourself.</p>
-                        <div class="card-footer">
-                            <span class="result-tag">1,300+ awards a year, 30% faster</span>
-                            <a href="case-studies/procurement-preference-calculator.html" class="read-more">Try it &rarr;</a>
-                        </div>
-                    </div>
-                    <div class="project-card reveal">
-                        <div class="card-tags"><span>Remote-First</span><span>Operating Rhythm</span></div>
-                        <h3>How I Work Remotely</h3>
-                        <p>A $5M program across 13 counties, a distributed team I never met in person, and five projects tracked without status meetings. The evidence and the habits behind it.</p>
-                        <div class="card-footer">
-                            <span class="result-tag">Results without sharing a building</span>
-                            <a href="case-studies/remote-operating-rhythm.html" class="read-more">Read &rarr;</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Track 2 -->
-            <div class="track ai-track">
-                <div class="track-header reveal">
-                    <h3><i class="fa-solid fa-wand-magic-sparkles"></i> Tech Ops Toolkit</h3>
-                    <p>Automation and AI builds, using mock data so they can be shared</p>
-                </div>
-                <div class="projects-grid">
-                    <div class="project-card reveal">
-                        <div class="card-tags"><span>Automation</span><span class="ai">AI</span><span class="mock">Mock data</span></div>
-                        <h3>Exec Meeting Prep Brief</h3>
-                        <p>A Zapier Agent that watches the calendar for meetings tagged [Prep], looks up the attendee in an Airtable stakeholder database, writes a one-page AI brief, and posts it to Slack 24 hours ahead.</p>
-                        <div class="card-footer">
-                            <span class="result-tag ai">Every external meeting briefed, zero manual research</span>
-                            <a href="case-studies/meeting-prep-automation.html" class="read-more">Read &rarr;</a>
-                        </div>
-                    </div>
-                    <div class="project-card reveal">
-                        <div class="card-tags"><span class="ai">AI</span><span>SOPs</span><span class="mock">Mock data</span></div>
-                        <h3>AI Ops Toolkit: Summary, Brief, SOP</h3>
-                        <p>Reusable prompts for an exec meeting summary, a CEO/CFO board-prep brief, and a procurement SOP, plus the review process that caught what the AI missed.</p>
-                        <div class="card-footer">
-                            <span class="result-tag ai">3 reusable prompts, human-reviewed</span>
-                            <a href="case-studies/ai-ops-toolkit.html" class="read-more">Read &rarr;</a>
-                        </div>
-                    </div>
-                    <div class="project-card reveal">
-                        <div class="card-tags"><span>Notion</span><span>Dashboards</span><span class="mock">Mock data</span></div>
-                        <h3>CEO Command Center</h3>
-                        <p>A one-page Notion dashboard for a Series B CEO: what's at risk, what's due in the next two weeks, which decisions are waiting on her, and a check for tasks with no owner.</p>
-                        <div class="card-footer">
-                            <span class="result-tag">Every priority owned, one scroll</span>
-                            <a href="case-studies/ceo-command-center.html" class="read-more">Read &rarr;</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section contact-section bg-alt">
-        <div class="container">
-            <div class="contact-box reveal">
-                <h2 class="section-title">Let’s Connect</h2>
-                <p>I'm open to remote, full-time <strong>Executive Assistant</strong>, <strong>Senior Executive Assistant</strong>, and <strong>Executive Business Partner</strong> roles supporting C-suite leaders and boards. The fastest way to reach me is <a href="mailto:sdurio5652@gmail.com">sdurio5652@gmail.com</a>.</p>
-
-                <div class="contact-details">
-                    <div class="contact-item">
-                        <i class="fa-solid fa-location-dot"></i>
-                        <span>Sacramento, CA (Remote, full-time)</span>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fa-solid fa-earth-americas"></i>
-                        <span>PST/PDT (Open to occasional travel)</span>
-                    </div>
-                </div>
-
-                <div class="contact-actions">
-                    <a href="https://linkedin.com/in/sparkledurio/" target="_blank" class="btn btn-primary">Connect on LinkedIn</a>
-                    <a href="Sparkle_Durio_Resume.pdf" class="btn btn-secondary" download>Download Resume</a>
+            <div class="contact-box">
+                <h2 class="section-title">Let's Talk</h2>
+                <p>Looking for someone who thinks a step ahead? I'd love to hear what you need.</p>
+                <div class="contact-actions" style="margin-top: 1.75rem;">
+                    <a href="contact.html" class="btn btn-primary">Contact me</a>
                 </div>
             </div>
         </div>
@@ -560,35 +149,10 @@
 
     <footer class="footer">
         <div class="container">
+            <p class="footer-links"><a href="index.html">Home</a> &middot; <a href="about.html">About</a> &middot; <a href="experience.html">Experience</a> &middot; <a href="portfolio.html">Portfolio</a> &middot; <a href="contact.html">Contact</a></p>
             <p>&copy; 2026 Sparkle Durio. Executive Assistant &amp; Executive Business Partner.</p>
         </div>
     </footer>
 
-    <script>
-        // Reveal on scroll logic
-        const reveals = document.querySelectorAll('.reveal');
-        const revealOnScroll = () => {
-            for (let i = 0; i < reveals.length; i++) {
-                let windowHeight = window.innerHeight;
-                let elementTop = reveals[i].getBoundingClientRect().top;
-                let elementVisible = 100;
-                if (elementTop < windowHeight - elementVisible) {
-                    reveals[i].classList.add('active');
-                }
-            }
-        };
-        window.addEventListener('scroll', revealOnScroll);
-        revealOnScroll(); // Initial check
-
-    </script>
-    <script type="application/ld+json">
-        {
-            "@context":"https://schema.org",
-            "@type":"WebSite",
-            "url":"https://sdurio.github.io/",
-            "name":"Sparkle Durio | Executive Assistant & Executive Business Partner",
-            "inLanguage":"en-US"
-        }
-    </script>
 </body>
 </html>
